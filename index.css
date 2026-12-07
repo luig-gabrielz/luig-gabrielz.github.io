@@ -1,0 +1,172 @@
+body {
+font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f9; /* Fundo levinho para destacar as caixas */
+  box-sizing: border-box;
+}
+
+#div-principal {
+  width: 100%;
+  max-width: 900px; /* Ocupa quase toda a tela sem esticar demais em monitores gigantes */
+}
+
+.tela {
+  display: none;
+  width: 100%;
+}
+
+.ativa {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Dá espaço automático entre os blocos */
+}
+
+/*  Título "Quiz-v1" gigante e centralizado */
+.titulo-quiz {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 10px 0;
+}
+
+h1 {
+  font-weight: 900;
+  font-size: clamp(3rem, 8vw, 6rem); /* Cresce conforme o tamanho da tela */
+  text-align: center;
+  margin: 10px 0;
+}
+
+/*  Textos da pergunta, placar e alternativas bem grandes */
+p, h2 {
+  font-weight: bold;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin: 10px 0;
+}
+
+/* Deixa "questão: 0" e "acertos: 0" lado a lado */
+#tela-enunciado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#div-pergunta {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/*  Caixas das alternativas grandes e clicáveis */
+#tela-alts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Remove o efeito extra dos <br> do seu HTML para não dar espaço duplo */
+#tela-alts br {
+  display: none;
+}
+#div-down {
+margin:10px;
+flex-direction: column;
+
+}
+#div-button-comecar{
+  display:flex;
+  justify-content: right;  
+}
+#botao-comecar{
+  padding:10px;
+  border-radius: 10px;
+  border : 3px solid #333;
+  cursor: pointer;
+  font-size: 1.0rem;
+  font-weight: bold;
+  
+}
+.div-alts {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border: 3px solid #333;
+  border-radius: 15px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+.div-alts:hover {
+  background-color: #dedada92;
+}
+
+/* O texto de cada alternativa */
+.div-alts span {
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-weight: bold;
+}
+.separacao{
+  margin: 10px;  
+  display: flex;
+  flex-wrap: wrap; /*se não tiver espaço ele corta pra baixo */
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 10000px rgba(0,0,0,0.1);
+  width: 100%;
+} 
+
+
+/*  Inputs de texto e caixinhas de marcar (checkbox) gigantes */
+input[type="text"], input:not([type="checkbox"]) {
+  font-size: 1.5rem;
+  padding: 15px;
+  border-radius: 12px;
+  border: 3px solid #333;
+  width: 80%;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  accent-color: #0000003a; /* deixa um pouck escuro */
+}
+
+/*  Botões grandes e chamativos */
+.botao-bonito{
+  font-size: 1.6rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: 3px solid #333;
+  background-color: white;
+  padding: 15px 30px;
+  cursor: pointer;
+  width: 100%;
+  margin: 5px 0px;
+  transition: 0.1s;
+}
+
+
+button:hover {
+  background-color: #333;
+  color: white;
+}
+
+button:active {
+  transform: scale(0.85);
+}
+
